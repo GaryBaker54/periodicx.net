@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I kept adding features until it stopped shipping · Gary Baker</title>
+<meta name="description" content="How I over-built Scrybe, what a video on constraints taught me, and why I cut it back to a proof of concept anyone can understand.">
+<style>
+  :root {
+    --bg: #f6f4ee;
+    --ink: #1b1d22;
+    --muted: #5a5f6b;
+    --cobalt: #1f4fa3;
+    --gold: #e8b425;
+    --rule: #d9d4c7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12141a;
+      --ink: #ecebe6;
+      --muted: #a3a6ae;
+      --cobalt: #6f9be8;
+      --gold: #f0c440;
+      --rule: #2a2d36;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 72px 20px 56px;
+  }
+  .tile {
+    width: 104px;
+    height: 104px;
+    border: 3px solid var(--cobalt);
+    border-radius: 6px;
+    background: var(--gold);
+    color: #14213d;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 6px 8px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    margin-bottom: 36px;
+  }
+  .tile .num { font-size: 13px; font-weight: 600; }
+  .tile .sym { font-size: 42px; font-weight: 700; line-height: 1; align-self: center; justify-self: center; font-family: system-ui, sans-serif; }
+  .tile .cls { font-size: 10px; text-align: center; letter-spacing: .04em; }
+  h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin: 0 0 28px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 20px; }
+  .aside { color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0 24px; }
+  ul.links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+  a { color: var(--cobalt); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+
+  .back { font-size: 15px; margin-bottom: 40px; display: inline-block; }
+  .date { color: var(--muted); font-size: 15px; margin: -16px 0 32px; }
+  h1 { font-size: 34px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">&larr; Gary Baker</a>
+
+  <h1>I kept adding features until it stopped shipping</h1>
+  <p class="date">December 1, 2026</p>
+
+  <p>In <a href="/posts/the-file-i-couldnt-paste">my last post</a> I said I'd write about what I got wrong along the way. This is the big one.</p>
+
+  <p>Scrybe started with a simple job: read a spreadsheet, work out which cells hold sensitive data, and protect them before anything leaves my machine. Then I kept going. It needed logins, I thought. Then users and roles. Then API keys and a REST API, webhooks, email alerts, an encryption vault and HTTPS. Every feature made sense on its own. Each one was something a real product would eventually need.</p>
+
+  <p>The trouble is that none of them answered the question anyone would ask first: does it actually find the sensitive data? And all of them stood between me and a version I could show someone.</p>
+
+  <p>What changed my mind was a video by David Epstein, <a href="https://www.youtube.com/watch?v=ZtbriAhl2UU">&ldquo;Why The Smartest People I Know Set Constraints, Not Goals.&rdquo;</a> He walks through examples from literature, music, film and technology, and the pattern is the same each time: people who set deliberate limits on themselves often do better work than people who have none. I watched it and recognized myself. I'd been designing for a company with a support team and enterprise customers. What I had was one person and a project that wasn't finished.</p>
+
+  <p>So I set most of it aside. Not deleted, just parked. The version I'm finishing now runs on your own machine as a simple local app. You open a file, Scrybe shows you what it thinks each column holds and how sure it is, and you choose a policy. The bar for calling it ready is clear: it has to get the columns right at least 95 percent of the time, and anything it isn't sure about gets flagged for review and protected in the meantime.</p>
+
+  <p>That's a proof of concept a person can understand in five minutes. Everything I parked can come back once there's a team to build it with.</p>
+
+  <p>If you build things, it's worth asking which of your features are for the product you have, and which are for the company you imagine. Mine were mostly for the second.</p>
+
+  <hr>
+  <ul class="links">
+    <li><a href="/">Home</a></li>
+    <li><a href="https://github.com/GaryBaker54">GitHub</a></li>
+    <li><a href="mailto:gbaker@periodicx.net">gbaker@periodicx.net</a></li>
+  </ul>
+</main>
+</body>
+</html>
