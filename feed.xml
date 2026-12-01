@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://periodicx.net/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>When in doubt, protect it</title>
+    <link>https://periodicx.net/posts/when-in-doubt-protect-it</link>
+    <guid isPermaLink="true">https://periodicx.net/posts/when-in-doubt-protect-it</guid>
+    <pubDate>Tue, 08 Dec 2026 08:45:00 -0500</pubDate>
+    <description>What Scrybe does when it isn't sure what a column holds: it protects it. Why a privacy tool should fail closed, every time.</description>
+  </item>
+  <item>
     <title>I kept adding features until it stopped shipping</title>
     <link>https://periodicx.net/posts/i-kept-adding-features</link>
     <guid isPermaLink="true">https://periodicx.net/posts/i-kept-adding-features</guid>

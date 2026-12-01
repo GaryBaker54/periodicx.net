@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When in doubt, protect it · Gary Baker</title>
+<meta name="description" content="What Scrybe does when it isn't sure what a column holds: it protects it. Why a privacy tool should fail closed, every time.">
+<!-- seo -->
+<link rel="canonical" href="https://periodicx.net/posts/when-in-doubt-protect-it">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Gary Baker · PeriodicX" href="/feed.xml">
+<meta property="og:site_name" content="PeriodicX">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When in doubt, protect it">
+<meta property="og:description" content="What Scrybe does when it isn&#x27;t sure what a column holds: it protects it. Why a privacy tool should fail closed, every time.">
+<meta property="og:url" content="https://periodicx.net/posts/when-in-doubt-protect-it">
+<meta property="og:image" content="https://periodicx.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PeriodicX tile: Px, 1999. Gary Baker, personal AI that runs on your own machine.">
+<meta property="article:published_time" content="2026-12-08T08:45:00-05:00">
+<meta property="article:author" content="Gary Baker">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "When in doubt, protect it",
+ "description": "What Scrybe does when it isn't sure what a column holds: it protects it. Why a privacy tool should fail closed, every time.",
+ "url": "https://periodicx.net/posts/when-in-doubt-protect-it",
+ "mainEntityOfPage": "https://periodicx.net/posts/when-in-doubt-protect-it",
+ "datePublished": "2026-12-08T08:45:00-05:00",
+ "image": "https://periodicx.net/og.png",
+ "author": {
+  "@type": "Person",
+  "name": "Gary Baker",
+  "url": "https://periodicx.net/",
+  "sameAs": [
+   "https://github.com/GaryBaker54",
+   "https://www.linkedin.com/in/baker-gary/"
+  ]
+ }
+}
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5afdf555a786434888b3cca0b77a3f30"}'></script>
+<!-- /seo -->
+<style>
+  :root {
+    --bg: #f6f4ee;
+    --ink: #1b1d22;
+    --muted: #5a5f6b;
+    --cobalt: #1f4fa3;
+    --gold: #e8b425;
+    --rule: #d9d4c7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12141a;
+      --ink: #ecebe6;
+      --muted: #a3a6ae;
+      --cobalt: #6f9be8;
+      --gold: #f0c440;
+      --rule: #2a2d36;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 18px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 72px 20px 56px;
+  }
+  .tile {
+    width: 104px;
+    height: 104px;
+    border: 3px solid var(--cobalt);
+    border-radius: 6px;
+    background: var(--gold);
+    color: #14213d;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 6px 8px;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    margin-bottom: 36px;
+  }
+  .tile .num { font-size: 13px; font-weight: 600; }
+  .tile .sym { font-size: 42px; font-weight: 700; line-height: 1; align-self: center; justify-self: center; font-family: system-ui, sans-serif; }
+  .tile .cls { font-size: 10px; text-align: center; letter-spacing: .04em; }
+  h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin: 0 0 28px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 20px; }
+  .aside { color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0 24px; }
+  ul.links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+  a { color: var(--cobalt); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+
+  .back { font-size: 15px; margin-bottom: 40px; display: inline-block; }
+  .date { color: var(--muted); font-size: 15px; margin: -16px 0 32px; }
+  h1 { font-size: 34px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">&larr; Gary Baker</a>
+
+  <h1>When in doubt, protect it</h1>
+  <p class="date">December 8, 2026</p>
+
+  <p>Every tool that handles personal data has to answer one uncomfortable question: what do you do when you're not sure?</p>
+
+  <p>Scrybe's answer is simple. If it can't tell what a column holds, it protects it.</p>
+
+  <p>That rule shows up everywhere. A column the classifier can't identify is labelled unknown, and every policy protects unknown columns. Full stop. If a column's name says one thing and its values say another, the values win when they can be proven, for example a number that passes the checksum real credit card numbers have to pass. A column called &ldquo;Notes&rdquo; with card numbers in it gets treated as card numbers.</p>
+
+  <p>The same goes for duplicates. Scrybe can spot when the same person appears twice in a file, but it never merges or removes anything on its own. It shows you what it found and you decide.</p>
+
+  <p>The cost of this approach is obvious: Scrybe will sometimes protect data that didn't need protecting. A product code gets masked because it looked like an ID number. I'm fine with that. Over-protecting means a few extra columns you unmask by hand. Under-protecting means someone's personal information ends up somewhere it shouldn't.</p>
+
+  <p>There's a word for this in engineering: fail closed. When a system fails, it fails in the safe direction, like a fire door that locks shut instead of swinging open. Most of my career has been spent on infrastructure where getting this wrong takes a whole environment down. It's the same instinct, pointed at people's data.</p>
+
+  <p>If you're building anything that makes decisions about sensitive information, decide in advance which way it fails. Then make it fail that way every time.</p>
+
+  <hr>
+  <ul class="links">
+    <li><a href="/">Home</a></li>
+    <li><a href="https://github.com/GaryBaker54">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/baker-gary/">LinkedIn</a></li>
+    <li><a href="mailto:gbaker@periodicx.net">gbaker@periodicx.net</a></li>
+  </ul>
+</main>
+</body>
+</html>
