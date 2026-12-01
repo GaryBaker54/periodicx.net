@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://periodicx.net/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>How I'll know it works</title>
+    <link>https://periodicx.net/posts/how-ill-know-it-works</link>
+    <guid isPermaLink="true">https://periodicx.net/posts/how-ill-know-it-works</guid>
+    <pubDate>Fri, 18 Dec 2026 08:45:00 -0500</pubDate>
+    <description>Why Scrybe's test is frozen, what the 95 percent bar really counts, and why a privacy tool has to prove how well it works.</description>
+  </item>
+  <item>
     <title>I kept adding features until it stopped shipping</title>
     <link>https://periodicx.net/posts/i-kept-adding-features</link>
     <guid isPermaLink="true">https://periodicx.net/posts/i-kept-adding-features</guid>
