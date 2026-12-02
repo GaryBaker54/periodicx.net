@@ -98,7 +98,8 @@ def put_seo(text, block, page):
 
 def person():
     return {"@type": "Person", "name": AUTHOR, "url": SITE + "/",
-            "sameAs": ["https://github.com/GaryBaker54"]}
+            "sameAs": ["https://github.com/GaryBaker54",
+                       "https://www.linkedin.com/in/baker-gary/"]}
 
 
 def main():
