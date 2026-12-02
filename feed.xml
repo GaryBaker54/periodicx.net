@@ -7,6 +7,13 @@
   <language>en</language>
   <atom:link href="https://periodicx.net/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Hide the names, keep the connections</title>
+    <link>https://periodicx.net/posts/hide-the-names-keep-the-connections</link>
+    <guid isPermaLink="true">https://periodicx.net/posts/hide-the-names-keep-the-connections</guid>
+    <pubDate>Fri, 11 Dec 2026 08:45:00 -0500</pubDate>
+    <description>Why Scrybe gives the same thing the same short placeholder everywhere, so an AI model can still see how your data connects without seeing who it is.</description>
+  </item>
+  <item>
     <title>I kept adding features until it stopped shipping</title>
     <link>https://periodicx.net/posts/i-kept-adding-features</link>
     <guid isPermaLink="true">https://periodicx.net/posts/i-kept-adding-features</guid>
