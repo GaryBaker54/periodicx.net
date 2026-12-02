@@ -30,6 +30,8 @@ SITE_NAME = "PeriodicX"
 OG_IMAGE = SITE + "/og.png"
 FEED_TITLE = "Gary Baker · PeriodicX"
 FEED_DESC = "Gary Baker on building Scrybe, a privacy tool that runs on your own machine."
+# Cloudflare Web Analytics site token. Public by design: it appears in every page.
+CF_BEACON_TOKEN = "5afdf555a786434888b3cca0b77a3f30"
 POST_TIME = dt.time(8, 45, tzinfo=dt.timezone(dt.timedelta(hours=-5)))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -81,6 +83,7 @@ def seo_block(url, title, desc, og_type, ld, extra=""):
 <script type="application/ld+json">
 {ld_json}
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "{CF_BEACON_TOKEN}"}}'></script>
 {SEO_END}"""
 
 
