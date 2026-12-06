@@ -106,7 +106,7 @@ def seo_block(url, title, desc, og_type, ld, extra="", feed="/feed.xml", feed_ti
 <meta property="og:image" content="{OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="PeriodicX tile: Px, 1999. Gary Baker, personal AI that runs on your own machine.">
+<meta property="og:image:alt" content="PeriodicX tile: Px, 1999. Gary Baker.">
 {extra}<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {ld_json}
@@ -127,6 +127,8 @@ def put_seo(text, block, page):
 def person():
     return {"@type": "Person", "name": AUTHOR, "url": SITE + "/",
             "image": SITE + "/gary.jpg",
+            "knowsAbout": ["Virtualization", "VMware vSphere", "VMware vCenter", "KVM",
+                           "libvirt", "Data privacy", "Personal AI"],
             "sameAs": ["https://github.com/GaryBaker54",
                        "https://www.linkedin.com/in/baker-gary/"]}
 
