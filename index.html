@@ -99,6 +99,11 @@
   a { color: var(--cobalt); text-decoration-thickness: 1px; text-underline-offset: 3px; }
   a:hover { text-decoration-thickness: 2px; }
   footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+  h2.blog { font-size: 20px; margin: 40px 0 4px; }
+  h2.blog a { color: inherit; text-decoration: none; }
+  h2.blog a:hover { color: var(--cobalt); }
+  h2.blog + .aside { font-size: 15px; margin-bottom: 14px; }
+  .back { font-size: 15px; margin-bottom: 40px; display: inline-block; }
 </style>
 </head>
 <body>
@@ -120,10 +125,17 @@
 
   <p class="aside">Off the clock: aspiring amateur comedian and keeper of two wild and crazy corgis.</p>
 
-  <h2 style="font-size:20px;margin:40px 0 12px">Writing</h2>
+  <!-- writing -->
+  <h2 class="blog"><a href="/scrybe/">Project Scrybe</a></h2>
+  <p class="aside">Scrybe is a privacy tool that runs on your own machine. It finds the personal data in a file and protects it before you share the file.</p>
   <p><a href="/posts/it-only-has-to-say-what-the-data-is">It only has to say what the data is</a> <span class="aside">· December 4, 2026</span></p>
   <p><a href="/posts/i-kept-adding-features">I kept adding features until it stopped shipping</a> <span class="aside">· December 1, 2026</span></p>
   <p><a href="/posts/the-file-i-couldnt-paste">The file I couldn't paste into ChatGPT</a> <span class="aside">· November 3, 2026</span></p>
+
+  <h2 class="blog"><a href="/moon-bear/">Project Moon Bear</a></h2>
+  <p class="aside">Project Moon Bear is an open-source replacement for vCenter, for organizations that can no longer afford VMware.</p>
+  <p class="aside">First post coming soon.</p>
+  <!-- /writing -->
 
   <hr>
 
