@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Project Moon Bear · Gary Baker</title>
+  <link>https://periodicx.net/moon-bear/</link>
+  <description>Project Moon Bear is an open-source replacement for vCenter, for organizations that can no longer afford VMware.</description>
+  <language>en</language>
+  <atom:link href="https://periodicx.net/moon-bear/feed.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>

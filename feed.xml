@@ -3,7 +3,7 @@
 <channel>
   <title>Gary Baker · PeriodicX</title>
   <link>https://periodicx.net/</link>
-  <description>Gary Baker on building Scrybe, a privacy tool that runs on your own machine.</description>
+  <description>Gary Baker on building Project Scrybe and Project Moon Bear.</description>
   <language>en</language>
   <atom:link href="https://periodicx.net/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
@@ -11,6 +11,7 @@
     <link>https://periodicx.net/posts/it-only-has-to-say-what-the-data-is</link>
     <guid isPermaLink="true">https://periodicx.net/posts/it-only-has-to-say-what-the-data-is</guid>
     <pubDate>Fri, 04 Dec 2026 08:45:00 -0500</pubDate>
+    <category>Project Scrybe</category>
     <description>Why Scrybe splits one job into two: a classifier that only says what the data is, and a policy that decides what happens to it.</description>
   </item>
   <item>
@@ -18,6 +19,7 @@
     <link>https://periodicx.net/posts/i-kept-adding-features</link>
     <guid isPermaLink="true">https://periodicx.net/posts/i-kept-adding-features</guid>
     <pubDate>Tue, 01 Dec 2026 08:45:00 -0500</pubDate>
+    <category>Project Scrybe</category>
     <description>How I over-built Scrybe, what a video on constraints taught me, and why I cut it back to a proof of concept anyone can understand.</description>
   </item>
   <item>
@@ -25,6 +27,7 @@
     <link>https://periodicx.net/posts/the-file-i-couldnt-paste</link>
     <guid isPermaLink="true">https://periodicx.net/posts/the-file-i-couldnt-paste</guid>
     <pubDate>Tue, 03 Nov 2026 08:45:00 -0500</pubDate>
+    <category>Project Scrybe</category>
     <description>Why I started building Scrybe: masking customer details in RVTools exports before an AI model ever sees them.</description>
   </item>
 </channel>
